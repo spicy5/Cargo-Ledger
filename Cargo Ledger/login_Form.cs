@@ -26,5 +26,20 @@ namespace Cargo_Ledger
         {
 
         }
+
+        private void login_Form_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label3_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pictureBox1_Click(object sender, EventArgs e)
+        {
+            pictureBox1.Load("https://media1.tenor.com/m/7YaUde9f4HMAAAAd/cargo-ship.gif");
+        }
     }
 }
