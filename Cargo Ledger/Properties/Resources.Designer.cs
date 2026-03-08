@@ -63,9 +63,19 @@ namespace Cargo_Ledger.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap tenor1 {
+        internal static System.Drawing.Bitmap icons8_building_48 {
             get {
-                object obj = ResourceManager.GetObject("tenor1", resourceCulture);
+                object obj = ResourceManager.GetObject("icons8-building-48", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icons8_truck_48 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-truck-48", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
